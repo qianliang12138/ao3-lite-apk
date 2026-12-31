@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         AO3 Stats Lite (Via 可用)
 // @namespace    local.ao3.stats.lite
-// @version      2.9.1
+// @version      2.9.6
 // @description  轻量版 AO3 增强：作品页一次性下载全书 EPUB/HTML/TXT、Kudos/Hits 质量比、阅读时长、章节级字数与耗时、按 tag 与标题屏蔽、屏蔽后自动补满列表页、列表页一键按热度排序。零 GM 依赖，可直接用于 Via 浏览器。
 // @author       local
 // @license      MIT
